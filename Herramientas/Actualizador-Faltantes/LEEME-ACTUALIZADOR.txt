@@ -1,0 +1,21 @@
+ECOSISTEMA VOX - ACTUALIZADOR DE DEPENDENCIAS FALTANTES
+========================================================
+
+Si Vox te dice que faltan librerias (por ejemplo faster_whisper o
+ctranslate2), haz esto:
+
+1. Descarga Ecosistema-Vox.bat (o extrae el ZIP).
+2. Doble clic a Ecosistema-Vox.bat.
+   - Es UN SOLO archivo: funciona aunque lo abras desde WinRAR,
+     porque no necesita ningun otro archivo al lado.
+3. Espera a que termine. No cierres la ventana.
+   Revisa tu Python e instalacion de Vox e instala solo las
+   librerias que falten, una por una.
+4. Al final abre Vox desde tu acceso directo o launcher.
+
+No borra tu configuracion, sesiones, glosario ni modelos.
+No necesitas administrador ni desactivar seguridad.
+
+Si algo sigue fallando, manda vox_actualizador_log.txt al grupo
+TUTORIAL (queda en tu carpeta de Vox o en
+%LOCALAPPDATA%\VoxEcosistema-Actualizador).

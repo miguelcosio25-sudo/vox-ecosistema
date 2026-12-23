@@ -1,0 +1,19 @@
+VOX ECOSISTEMA - INSTALADOR DIAGNOSTICO SIN EXE
+================================================
+Para quien no pudo instalar: WinRAR, Temp, pip, SAC o Python.
+
+1. Descarga el ZIP. Si puedes, clic derecho -> Extraer todo.
+   Si lo abres desde WinRAR igual, el diagnostico se copia solo
+   a carpeta persistente cuando el paquete viene completo.
+2. Doble clic a Instalar-Vox-Diagnostico.bat
+3. Si pide Python 3.12 64-bit, instalalo de python.org marcando
+   PATH y py launcher, y reabre el .bat.
+4. Espera: revisa permisos, disco, SAC/antivirus (solo lee),
+   internet y librerias; repara solo lo faltante.
+5. Se crea acceso directo "Vox Ecosistema" y abre el launcher.
+   PC baja/media: elige Vox Populi Lite, asiste igual, ligero.
+
+No desactives Control Inteligente ni uses administrador.
+No se borran configuracion, sesiones ni modelos.
+Si algo falla, manda vox_diagnostico.txt al grupo: ahi dice
+exactamente que paso y que sigue. Gratis, local, beta controlada.

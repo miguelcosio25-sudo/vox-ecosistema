@@ -1,0 +1,30 @@
+VOX-Ecosistema-Populus-Lite-Vita
+Archivos:
+AUDITORIA-DEPENDENCIAS.txt  2293 bytes
+Ecosistema Vox.bat  1893 bytes
+Herramientas/Actualizador-Faltantes/Ecosistema-Vox.bat  17549 bytes
+Herramientas/Actualizador-Faltantes/LEEME-ACTUALIZADOR.txt  894 bytes
+Herramientas/Diagnostico/Instalar-Vox-Diagnostico.bat  1188 bytes
+Herramientas/Diagnostico/LEEME-DIAGNOSTICO.txt  964 bytes
+Herramientas/Diagnostico/vox_diagnostico.py  15900 bytes
+Instalar-Vox-Ecosistema.bat  1109 bytes
+LEEME.txt  2428 bytes
+TUTORIAL-WINDOWS-11.txt  1869 bytes
+app/launcher_ecosistema.py  6837 bytes
+app/lite/vox_auto_lite.py  16202 bytes
+app/lite/vox_populi_lite.py  1619546 bytes
+app/lite/vox_single_instance.py  9322 bytes
+app/lite/vox_superior.py  141914 bytes
+app/populus/vox_populus.py  1646975 bytes
+app/populus/vox_single_instance.py  9322 bytes
+app/populus/vox_superior.py  141914 bytes
+app/vita/vox_single_instance.py  9322 bytes
+app/vita/vox_superior.py  141914 bytes
+app/vita/vox_vita.py  1648422 bytes
+app/vox_logo.ico  112049 bytes
+app/vox_logo_256.png  71390 bytes
+app/vox_preflight.py  19441 bytes
+app/vox_single_instance.py  9322 bytes
+instalar_vox_ecosistema.py  12370 bytes
+requirements.txt  981 bytes
+vox_preflight.py  19441 bytes

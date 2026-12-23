@@ -1,0 +1,38 @@
+AUDITORIA DEPENDENCIAS VOX - 23 dic 2026 (PyPI, ruedas cp312 win_amd64)
+Verificado archivo por archivo en pypi.org; nada inventado.
+
+setuptools==80.9.0    py3-none-any OK, PRIMERO: setuptools>=81
+                      elimino pkg_resources y faster_whisper/
+                      ctranslate2 fallan al importar con
+                      "No module named 'pkg_resources'" aunque pip
+                      diga "already satisfied" (visto en PC real
+                      con setuptools 84.2.1). 80.9.0 (<81) si trae
+                      pkg_resources. El reparador verifica
+                      import pkg_resources, lo fuerza con
+                      --force-reinstall si falta y lo re-audita
+                      al terminar por si otra dependencia lo subio.
+numpy==2.1.3          cp312 win_amd64 OK
+scipy==1.14.1         cp312 win_amd64 OK (sin win32: exige Python 64-bit)
+customtkinter==5.2.2  py3-none-any OK
+soundcard==0.4.3      py3-none-any OK (transitiva cffi cp312 win_amd64 OK)
+PyAudioWPatch==0.2.12.7 cp312 win_amd64 OK
+faster-whisper==1.2.1 py3-none-any OK (tokenizers/onnxruntime/av/tqdm
+                      resolvieron rueda win_amd64 cp312 en la prueba)
+argostranslate==1.9.6 py3-none-any, PERO exige sacremoses==0.0.53 que
+                      solo tiene sdist sin rueda -> con --only-binary
+                      puro SIEMPRE falla en PC limpia. Excepcion unica:
+                      --no-binary=sacremoses (puro Python, sin compilador).
+                      sentencepiece==0.2.0 cp312 win_amd64 OK.
+                      stanza==1.1.1 py3-none-any (arrastra torch, pesado,
+                      ya era asi; no se subio Argos a 1.10/1.11 porque
+                      suma spacy+stanza nuevo = mas peso y riesgo).
+ctranslate2==4.6.0    cp312 win_amd64 OK (sin win32)
+huggingface_hub==0.26.2 py3-none-any OK
+sherpa-onnx==1.12.23  NO EXISTE en PyPI (404, causa del error frecuente)
+sherpa-onnx>=1.12.26,<1.13  resuelve 1.12.40 cp312 win_amd64 OK (probado
+                      en PC real: bajo de 2.0.4 a 1.12.40)
+
+Reparacion: un paquete por vez con pip --user --only-binary=:all:
+(--no-binary=sacremoses solo Argos), timeout/reintentos, verificacion
+por import real + version, log vox_actualizador_log.txt. Un fallo no
+bloquea los demas y queda identificado por nombre.

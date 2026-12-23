@@ -1,0 +1,22 @@
+# Vox Ecosistema - dependencias auditadas 23 dic 2026 contra PyPI
+# Ruedas Windows cp312 win_amd64 (o py3-none-any) verificadas una por una.
+# sherpa-onnx==1.12.23 NO existe en PyPI (404): por eso rango, resuelve 1.12.40.
+# argostranslate==1.9.6 exige sacremoses==0.0.53, que solo tiene sdist
+# (sin rueda): el instalador/actualizador usa --no-binary=sacremoses solo
+# para ese paquete puro-Python; todo lo demas --only-binary=:all:.
+# setuptools>=81 elimino pkg_resources y faster_whisper/ctranslate2
+# fallan al importar ("No module named 'pkg_resources'") aunque pip
+# diga "already satisfied" (visto con setuptools 84.2.1). Por eso
+# setuptools==80.9.0 (<81, py3-none-any) va PRIMERO y se verifica
+# import pkg_resources; el reparador lo fuerza si falta.
+setuptools==80.9.0
+numpy==2.1.3
+scipy==1.14.1
+customtkinter==5.2.2
+soundcard==0.4.3
+PyAudioWPatch==0.2.12.7
+faster-whisper==1.2.1
+argostranslate==1.9.6
+ctranslate2==4.6.0
+huggingface_hub==0.26.2
+sherpa-onnx>=1.12.26,<1.13

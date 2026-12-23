@@ -1,0 +1,29 @@
+VOX ECOSISTEMA SIN EXE - Windows 11 Control Inteligente (SAC)
+Gratis, local, beta controlada. Glosario limpio 11,967. Sin desactivar SAC, sin administrador.
+No trae EXE de Vox: usa pythonw.exe oficial firmado de Python 3.12.
+
+1. Descarga Vox-Ecosistema-Sin-EXE.zip
+2. Clic derecho al ZIP -> Extraer todo -> Extraer. No abras desde WinRAR.
+3. Abre la carpeta extraida y doble clic a Instalar-Vox-Ecosistema.bat
+4. Si no tienes Python 3.12, se abrira python.org 3.12.8 firmado:
+   Windows installer (64-bit), marca Add python.exe to PATH y py launcher.
+   Vuelve a dar doble clic a Instalar-Vox-Ecosistema.bat
+5. Espera librerias (internet primera vez, no cierres ventana).
+6. Se crea acceso directo "Vox Ecosistema" en Escritorio y abre el launcher.
+7. El launcher recomienda automatico segun tu PC: Lite en PC baja/media,
+   Populus en PC buena. Vita = bloque vivo.
+8. Primera vez cada app descarga modelo ligero y Argos; despues local.
+
+Si falla: captura + vox_boot_log.txt en %LOCALAPPDATA%\VoxEcosistema
+Desinstalar: borra %LOCALAPPDATA%\VoxEcosistema y el acceso directo.
+Plan B si SAC frena el .bat: instala Python 3.12 oficial y doble clic a
+instalar_vox_ecosistema.py
+
+FLUJO VOX (preflight + auditoría)
+1. Extrae el ZIP completo (no abras dentro de WinRAR/Temp).
+2. Doble clic a "Ecosistema Vox.bat".
+3. Antes de empezar analiza: Windows, Python 3.12 64-bit, CPU/RAM, audio, permisos, carpeta, dependencias y modelos. Explica qué revisa.
+4. Repara solo lo faltante, sin borrar datos/config/modelos, sin administrador ni desactivar seguridad.
+5. Al terminar audita imports, hashes, archivos de Populus/Lite/Vita e instancia única; deja vox_preflight_log.txt.
+6. Se abre el launcher: Vox Populus, Vox Populi Lite o Vox Vita (solo una a la vez). Ancla el acceso directo "Vox Ecosistema" a barra de tareas.
+Si tu PC es baja/media usa Vox Populi Lite automático.
